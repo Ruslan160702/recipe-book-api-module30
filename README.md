@@ -162,3 +162,7 @@ pytest -v
 Используется SQLite с асинхронным драйвером aiosqlite.
 
 Таблицы создаются автоматически при запуске приложения.
+
+## CI/CD
+
+Automated testing and code quality checks are performed using GitHub Actions.
