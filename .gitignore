@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Database
+*.db
+
+# IDE
+.vscode/
+
+# System
+.DS_Store
